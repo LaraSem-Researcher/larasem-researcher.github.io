@@ -39,7 +39,7 @@ show_os_projects: true
 show_contact_card: true
 
 # GITHUB-METADATA
-repository: LaraSem-Researcher/lara_sem.github.io
+repository: LaraSem-Researcher/larasem-researcher.github.io
 projects:
   # Sorting for the non-featured list. One value only:
   #   stars  -> most stars first, most recently pushed breaks ties

@@ -124,8 +124,8 @@
   title_nl: Ph.D. in Theoretische en evolutionaire biologie
   title-url: https://cuni.cz/
   date: 2023
-  subtitle: <p>Charles University</p><p>Prague, Czechia</p><p>Designed and conducted empirical studies, from formulating research questions to data collection. Carried out statistical analyses (e.g., linear mixed-model analysis) and data visualisations in R and Python. Presented findings at international conferences and co-authored peer-reviewed articles. Co-organised the PTNCE conference (2019).</p>
-  subtitle_nl: <p>Charles University</p><p>Praag, Tsjechië</p><p>Ontwierp en voerde empirische studies uit, van het formuleren van onderzoeksvragen tot de dataverzameling. Voerde statistische analyses uit (bijv. lineaire mixed-model-analyse) en maakte datavisualisaties in R en Python. Presenteerde bevindingen op internationale congressen en was co-auteur van peer-reviewed artikelen. Was medeorganisator van het PTNCE-congres (2019).</p>
+  subtitle: <p>Charles University</p><p>Prague, Czechia</p><p>Designed and conducted empirical studies in <em>evolutionary psychology</em>, from formulating research questions to data collection. Carried out statistical analyses (e.g., linear mixed-model analysis) and data visualisations in R and Python. Presented findings at international conferences and co-authored peer-reviewed articles. Co-organised the PTNCE conference (2019).</p>
+  subtitle_nl: <p>Charles University</p><p>Praag, Tsjechië</p><p>Ontwierp en voerde empirische studies in de <em>evolutionaire psychologie</em> uit, van het formuleren van onderzoeksvragen tot de dataverzameling. Voerde statistische analyses uit (bijv. lineaire mixed-model-analyse) en maakte datavisualisaties in R en Python. Presenteerde bevindingen op internationale congressen en was co-auteur van peer-reviewed artikelen. Was medeorganisator van het PTNCE-congres (2019).</p>
   tags:
     - tag: R
     - tag: Python
