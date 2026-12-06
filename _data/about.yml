@@ -1,16 +1,34 @@
 # "About Me" text, one list of paragraphs per language.
 # A language with no entry here shows the English text instead.
+# The last paragraph of each language is shown as a closing line (italic,
+# centred, with a short line above it).
 # Paragraphs may contain HTML, e.g. a link:
 #   <a class="highlight-link" href="https://example.com" target="_blank" rel="noreferrer">example</a>
 
 en:
   - >-
-    As a bioinformatician, I'm passionate about connecting evolutionary processes with real-world applications. I use advanced machine-learning techniques to solve biological challenges. In my day-to-day work, I study how viral diseases evolve to help the scientific community make important discoveries that can improve public health.
+    Hi, I’m Lara. I’m a researcher with a background in both academic research and industry. During my Ph.D. and in roles at companies and organisations, I’ve helped people understand behaviour and make better decisions. I’ve applied research skills across different settings, combining data analysis, interviews, and other qualitative methods to uncover insights and provide practical advice.
   - >-
-    Outside of work, I immerse myself in open-source projects, fueling my dedication to the field. I also enjoy hiking and capturing the beauty of nature through photography. These hobbies balance my analytical side, allowing my creativity to flourish. I'm always eager to learn and often dedicate time to acquiring new skills or expanding my knowledge. And to top it off, I'm the proud dad of two mischievous cats!
+    I’m naturally curious and enjoy noticing patterns and connections. I like understanding how different pieces fit together, asking questions, and turning complex information into something clear and useful. I enjoy working with both numbers and stories: using R and Python for analysis and visualisation, as well as interviews and qualitative research to understand people’s experiences and motivations.
+  - >-
+    Almost everything I’ve worked on has been a team effort, from research projects during my Ph.D. to projects with colleagues across different departments. I enjoy collaborating with people from different backgrounds, sharing ideas, and building on each other’s strengths, and I find that the best insights often come from working together.
+  - >-
+    Outside of work, stories play a big part in my life. I’m writing the story for a walking-simulator puzzle game, and I love story-driven games, including The Widow’s Boutique and Coffee Talk Tokyo, for the way they create atmosphere, reflection, and human connection. I’m also an avid reader: some of my favourite reads from 2026 include Before the Coffee Gets Cold, The Correspondent, Paarden Vliegen Business Class, and Suriname: Vijftig jaar tussen zorg en hoop.
+  - >-
+    Figure skating is another form of storytelling that I love. Skating to music can be so expressive, and a programme can tell a whole story through movement. I’m currently training in figure skating myself, which has been a wonderfully humbling experience and a reminder that progress comes from practice.
+  - >-
+    Whether I’m working with data, writing a story, or practising on the ice, I approach things with curiosity and attention to detail, and that’s also what I hope to bring to a team, along with a genuine enjoyment of problem-solving.
 
-# nl:
-#   - >-
-#     Eerste alinea.
-#   - >-
-#     Tweede alinea.
+nl:
+  - >-
+    Hoi, ik ben Lara. Ik ben onderzoeker met een achtergrond in zowel academisch onderzoek als het bedrijfsleven. Tijdens mijn promotieonderzoek en in functies bij bedrijven en organisaties heb ik mensen geholpen gedrag te begrijpen en betere beslissingen te nemen. Ik heb mijn onderzoeksvaardigheden in verschillende omgevingen ingezet, waarbij ik data-analyse, interviews en andere kwalitatieve methoden combineer om inzichten te verkrijgen en praktisch advies te geven.
+  - >-
+    Ik ben van nature nieuwsgierig en zie graag patronen en verbanden. Ik wil begrijpen hoe verschillende stukjes in elkaar passen, stel graag vragen en maak van complexe informatie iets wat helder en bruikbaar is. Ik werk graag met zowel cijfers als verhalen: met R en Python voor analyse en visualisatie, en met interviews en kwalitatief onderzoek om de ervaringen en drijfveren van mensen te begrijpen.
+  - >-
+    Bijna alles waaraan ik heb gewerkt, was teamwerk: van onderzoeksprojecten tijdens mijn promotie tot projecten met collega’s van verschillende afdelingen. Ik werk graag samen met mensen met verschillende achtergronden, deel graag ideeën en bouw graag voort op elkaars sterke punten. Ik merk dat de beste inzichten vaak ontstaan door samen te werken.
+  - >-
+    Naast mijn werk spelen verhalen een grote rol in mijn leven. Ik schrijf het verhaal voor een walking-simulator-puzzelgame en ik houd van verhalende games, zoals The Widow’s Boutique en Coffee Talk Tokyo, omdat ze sfeer, reflectie en menselijke verbinding kunnen creëren. Ik ben ook een fervent lezer: enkele van mijn favoriete boeken van 2026 zijn Before the Coffee Gets Cold, The Correspondent, Paarden Vliegen Business Class en Suriname: Vijftig jaar tussen zorg en hoop.
+  - >-
+    Kunstschaatsen is een andere vorm van verhalen vertellen waar ik van houd. Schaatsen op muziek kan zo expressief zijn, en een programma kan een heel verhaal vertellen door beweging. Ik train momenteel zelf in het kunstschaatsen, wat een prachtige les in bescheidenheid is en een herinnering dat vooruitgang voortkomt uit oefening.
+  - >-
+    Of ik nu met data werk, een verhaal schrijf of op het ijs train: ik benader dingen met nieuwsgierigheid en oog voor detail, en dat is ook wat ik hoop mee te brengen in een team, samen met echt plezier in het oplossen van problemen.

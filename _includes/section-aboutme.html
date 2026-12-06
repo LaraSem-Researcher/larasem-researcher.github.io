@@ -4,5 +4,5 @@
 <h2 id="about-me-section" class="title">{{ t.about_me_title }}</h2>
 {%- assign about = site.data.about[lang] | default: site.data.about[site.default_lang] -%}
 {% for paragraph in about %}
-<p class="description" data-aos="fade">{{ paragraph }}</p>
+<p class="description{% if forloop.last and forloop.length > 1 %} closing{% endif %}" data-aos="fade">{{ paragraph }}</p>
 {% endfor %}

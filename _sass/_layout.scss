@@ -28,6 +28,25 @@
   text-align: left;
 }
 
+/* About Me: the last paragraph is a closing line - italic, centred, set off
+   by a short amber line above it. */
+.layout .card .description.closing {
+  color: $heading-color;
+  font-style: italic;
+  margin-top: 2rem;
+  text-align: center;
+
+  &::before {
+    background: $amber;
+    border-radius: 1px;
+    content: "";
+    display: block;
+    height: 2px;
+    margin: 0 auto 1.25rem;
+    width: 3.5rem;
+  }
+}
+
 .neumorphism-button {
   background: $neumorphism-button-bg;
   box-shadow: $neumorphism-button-box-shadow;
