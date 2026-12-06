@@ -47,7 +47,7 @@ projects:
   sort_by: stars
   # Hand-picked repositories, rendered first and with a tinted card background.
   # These always show, even if they are forks or archived.
-  featured: []
+  featured: [arbeidsongevallen]
   exclude:
     archived: true
     forks: false
