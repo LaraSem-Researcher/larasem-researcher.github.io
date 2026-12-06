@@ -1,11 +1,11 @@
-<div id="landing">
+<div id="landing" data-particles="{{ '/assets/particles.json' | prepend: site.baseurl }}">
   <div class="landing-title">
     <h1>
       <span class="highlight-title">{{site.username}}</span>
     </h1>
     <h1>
       <span id="txt-rotate" data-period="2000"
-        data-rotate='["{{site.typing_text}}", "scroll down for more..."]'
+        data-rotate='{{ t.typing_text | append: "|" | append: t.scroll_hint | split: "|" | jsonify | replace: "'", "&#39;" }}'
       >
       </span>
     </h1>
@@ -104,10 +104,8 @@
         </a>
       {% endif %}
 
-      {% if site.blog_link != null %}
-        <a class="social-link" aria-label="My Blog" target="_blank"
-          rel="noreferrer" href="{{site.blog_link}}"
-        >
+      {% if site.show_blog %}
+        <a class="social-link" aria-label="{{ t.menu_blog }}" href="{{ t.blog_url | prepend: site.baseurl }}">
           <svg viewBox="0 0 200 200" class="circle">
             <circle cx="100" cy="100" r="80" />
           </svg>
@@ -116,7 +114,7 @@
               <use x="12" y="12" width="24" height="24" viewBox="0 0 48 48" xlink:href="{{ "/assets/img/solid.svg#blog" | prepend: site.baseurl }}"></use>
             </svg>
           </div>
-          <span class="label">Blog</span>
+          <span class="label">{{ t.menu_blog }}</span>
         </a>
       {% endif %}
     </div>

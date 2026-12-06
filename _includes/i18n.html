@@ -1,0 +1,18 @@
+{%- comment -%}
+  Sets up the language variables. Every layout includes this first, because
+  Jekyll renders each layout separately and variables do not carry over.
+
+    lang          this page's language code (from front-matter defaults in
+                  _config.yml: en at the root, nl under /nl/)
+    t             that language's interface text, _data/i18n/<lang>.yml
+    section_base  prefix for homepage section links (empty on the homepage)
+    translations  this page in every language it exists in (see translations.html)
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.default_lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if page.layout == 'home' -%}
+  {%- assign section_base = '' -%}
+{%- else -%}
+  {%- assign section_base = t.home_url | prepend: site.baseurl -%}
+{%- endif -%}
+{%- include translations.html -%}

@@ -1,5 +1,7 @@
 # Documentation for _config.yml
 
+> **Note:** this site is bilingual. Text shown to visitors (`typing_text`, the section titles such as `about_me_title`, `contact_description` and `description`) is no longer set here: it is in `_data/i18n/en.yml` and `_data/i18n/nl.yml`. `blog_link` is replaced by `show_blog`, since the blog is part of this site. See the README's *Languages* and *Blog* sections.
+
 ## General Site Settings
 
 * `title`: This will be displayed as the website's name in your browser tab.

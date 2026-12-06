@@ -1,5 +1,6 @@
 # > name: Name of your project
 # > descr: Description of your project
+# > descr_nl: Dutch description (optional; falls back to descr)
 # > demo: Link to your project
 # > tags: List of technologies you used in your projects
 #

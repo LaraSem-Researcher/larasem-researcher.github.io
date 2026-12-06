@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{%- include i18n.html -%}
+{%- comment -%}
+  A single blog post. English posts live in _posts/, Dutch ones in nl/_posts/;
+  _config.yml gives each its `lang`, URL and this layout. If the post has a
+  translation (same `ref:`), a link to it is shown under the title.
+{%- endcomment -%}
+<div class="layout blog">
+  <article class="card neumorphism-card-big post">
+    <header class="post-header">
+      <h1 class="post-title">{{ page.title }}</h1>
+      <div class="post-meta">
+        {% include localized-date.html date=page.date %}
+      </div>
+      {% for tr in translations %}
+        {% if tr.lang != lang %}
+          <p class="post-translation">
+            <a class="highlight-link" href="{{ tr.url | prepend: site.baseurl }}" hreflang="{{ tr.lang }}" lang="{{ tr.lang }}">
+              {{ site.data.i18n[tr.lang].read_in_this_language }}
+            </a>
+          </p>
+        {% endif %}
+      {% endfor %}
+    </header>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+
+    <footer class="post-footer">
+      <a class="highlight-link" href="{{ t.blog_url | prepend: site.baseurl }}">&larr; {{ t.blog_back }}</a>
+    </footer>
+  </article>
+</div>

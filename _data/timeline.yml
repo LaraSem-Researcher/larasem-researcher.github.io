@@ -4,6 +4,15 @@
 # > subtitle: The description under the title
 # > tags: List of tags you want to associate with the entry
 # > timeline-side: The side on which you want to display the entry: left or right
+#
+# Dutch: add the same field with an `_nl` suffix (title_nl, date_nl,
+# subtitle_nl, and tag_nl inside tags). Fields without one show in English.
+#   - title: PhD in Biology
+#     title_nl: Promotie in de Biologie
+#     date: 2022
+#     tags:
+#       - tag: Evolutionary Biology
+#         tag_nl: Evolutiebiologie
 
 # Example of a timeline entry
 # - title: airbnb
@@ -18,61 +27,34 @@
 #   timeline-side: right
 
 
-- title: Bioinformatician - Postdoctoral Fellow
-  title-url: https://wrair.health.mil/
-  date: 2022-Present
-  subtitle: <p>Walter Reed Army Institute of Research</p><p>Silver Spring, MD</p>
-  tags:
-    - tag: Machine Learning
-    - tag: Viral Disease Research
-    - tag: Phylogenetics
-  timeline-side: right
-
-- title: Research and Teaching Assistant
-  title-url: https://bio.upenn.edu
-  date: 2016-2022
-  subtitle: <p>University of Pennsylvania</p><p>Philadelphia, PA</p>
-  tags:
-    - tag: Teaching (Evolution, Ecology, Intro Bio)
-    - tag: Bioinformatics
-    - tag: RStudio
-    - tag: Bash 
-  timeline-side: right
-
-- title: PhD in Biology
-  title-url: https://bio.upenn.edu/
-  date: 2022
-  subtitle: <p>University of Pennsylvania</p><p>Philadelphia, PA</p>
-  tags:
-    - tag: Evolutionary Biology
-    - tag: Field Experiments
-    - tag: <i>Drosophila melanogaster</i>
-    - tag: Pipeline Development
+- title: Ph.D. in Theoretical and Evolutionary Biology
+  title_nl: Ph.D. in Theoretische en evolutionaire biologie
+  title-url: https://cuni.cz/
+  date: 2023
+  subtitle: <p>Charles University</p><p>Prague, Czechia</p>
+  subtitle_nl: <p>Charles University</p><p>Praag, Tsjechië</p>
   timeline-side: left
 
-- title: Research and Teaching Assistant
-  title-url: https://bio.metu.edu.tr
-  date: 2014-2015
+- title: MS in Cognitive Science
+  title_nl: MS in Cognitiewetenschap
+  title-url: https://www.metu.edu.tr/
+  date: 2017
   subtitle: <p>Middle East Technical University</p><p>Ankara, Turkey</p>
-  tags:
-    - tag: Teaching (Genetics and Statistics)
-    - tag: Research
-  timeline-side: right
-
-- title: MS in Biology
-  title-url: https://bio.metu.edu.tr
-  date: 2016
-  subtitle: <p>Middle East Technical University</p><p>Ankara, Turkey</p>
-  tags:
-    - tag: Evolutionary Biology
-    - tag: Python
-    - tag: Modeling
+  subtitle_nl: <p>Middle East Technical University</p><p>Ankara, Turkije</p>
   timeline-side: left
 
-- title: BS in Biology
-  title-url: https://bio.metu.edu.tr
+- title: MSc in Social Psychology and Its Applications
+  title_nl: MSc in Toegepaste sociale psychologie
+  title-url: https://www.rug.nl/
   date: 2013
+  subtitle: <p>Rijksuniversiteit Groningen</p><p>Groningen, The Netherlands</p>
+  subtitle_nl: <p>Rijksuniversiteit Groningen</p><p>Groningen, Nederland</p>
+  timeline-side: left
+
+- title: BS in Psychology
+  title_nl: BS in Psychologie
+  title-url: https://www.metu.edu.tr/
+  date: 2012
   subtitle: <p>Middle East Technical University</p><p>Ankara, Turkey</p>
-  tags:
-    - tag: Minor in Physics 
+  subtitle_nl: <p>Middle East Technical University</p><p>Ankara, Turkije</p>
   timeline-side: left

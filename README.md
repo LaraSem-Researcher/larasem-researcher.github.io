@@ -17,6 +17,8 @@
     * [_config.yml](#_configyml)
     * [Github Metadata Plugin](#github-metadata-plugin)
     * [_data/*.yml](#_datayml)
+    * [Languages (English and Dutch)](#languages-english-and-dutch)
+    * [Blog](#blog)
     * [Particles.js](#particlesjs)
 * [Contributing](#contributing)
 * [License](#license)
@@ -137,6 +139,8 @@ docker run --rm --volume="${PWD}:/srv" -p 4000:4000 --name {NEW_CONTAINER_NAME} 
 
 ### Running Locally Without Docker
 
+**Easiest:** run `scripts/preview.sh` and open http://localhost:4000. It works with the Ruby that ships with macOS, installs everything it needs inside the repo on first run, and rebuilds the CSS and JS as you edit. The steps below need Ruby 3.1 or newer.
+
 ```sh
 yarn install          # or: npm install
 bundle install
@@ -198,6 +202,38 @@ Example:
 #### _data/*.yml
 
 Edit files inside `_data` to add information to the portfolio. For documentation, refer to [docs/data.md](https://github.com/longpdo/neumorphism/blob/master/docs/data.md).
+
+#### Languages (English and Dutch)
+
+The site is bilingual. English is the default at `/`, Dutch lives under `/nl/`, and the menu has a language switch (`NL` / `EN`) that goes to the same page in the other language when it exists.
+
+* **Interface text** (section titles, menu, buttons, footer) is in `_data/i18n/en.yml` and `_data/i18n/nl.yml`. Every key must exist in both files.
+* **About Me** text is in `_data/about.yml`, as a list of paragraphs under `en:` and `nl:`.
+* **Timeline, projects**: add a Dutch version of any field with an `_nl` suffix (`title_nl`, `subtitle_nl`, `date_nl`, `tag_nl`, `descr_nl`). Anything without one shows in English.
+* **Skills, name, links** are shared by both languages.
+
+#### Blog
+
+Posts are Markdown files named `YYYY-MM-DD-short-title.md`:
+
+* English posts go in `_posts/` and appear at `/blog/...`
+* Dutch posts go in `nl/_posts/` and appear at `/nl/blog/...`
+
+A post only needs a title:
+
+```markdown
+---
+title: "My first post"
+---
+The first paragraph is used as the summary on the blog page.
+
+## A heading
+
+More text, **bold**, a [link](https://example.com), and an image:
+![Description](/assets/img/blog/photo.jpg)
+```
+
+Both blog pages (`/blog/` and `/nl/blog/`) list every post in both languages, each marked `EN` or `NL`. If you write the same post in both languages, give both files the same `ref:` (e.g. `ref: first-post`); they then link to each other, and each blog page lists only the version in its own language.
 
 #### Particles.js
 

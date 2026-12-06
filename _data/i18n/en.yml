@@ -1,0 +1,54 @@
+# English interface text. Every key here must also exist in nl.yml.
+# Content that is yours (bio, timeline entries) lives in the other _data files;
+# this file is only for the site's fixed labels.
+
+language_name: English
+home_url: /
+blog_url: /blog/
+
+# Head
+description: OLZK's Personal website
+
+# Landing page
+typing_text: Researcher
+scroll_hint: scroll down for more...
+
+# Menu
+menu_about: About
+menu_skills: Skills
+menu_timeline: Timeline
+menu_projects: Projects
+menu_contact: Contact
+menu_blog: Blog
+switch_to: Nederlands  # label of the link that switches to the OTHER language
+
+# Sections
+about_me_title: About Me
+skills_title: Skills
+skills_all: All
+skills_languages: Languages
+skills_frameworks: Environments
+skills_tools: Tools
+timeline_title: Education & Experience
+timeline_resume_before: For more information, have a look at my
+timeline_resume_link: resume
+timeline_education: Education
+timeline_experience: Experience
+projects_title: Projects
+os_projects_title: Github Projects
+project_website: Website
+contact_title: Contact
+contact_description: Feel free to contact me.
+
+# Blog
+blog_title: Blog
+blog_intro: Posts in English and Dutch.
+blog_empty: No posts yet.
+read_in_this_language: Read this in English  # shown on the OTHER language's version of a translated post
+blog_back: All posts
+months: [January, February, March, April, May, June, July, August, September, October, November, December]
+
+# Footer
+footer_built_with: Built with
+footer_powered_by: and Powered by
+footer_design_by: Design, interactivity, and mobile improvements by

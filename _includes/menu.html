@@ -1,0 +1,48 @@
+{%- comment -%}
+  Section links point at anchors on the homepage. On the homepage itself
+  `section_base` is empty so the links stay plain `#anchors` (app.js scrolls
+  smoothly to those); elsewhere it is the homepage URL for this language.
+
+  The last item switches language: to this page's translation when one
+  exists, otherwise to the other language's blog (on blog pages) or homepage.
+{%- endcomment -%}
+<div class="hamburger-menu">
+  <a id="menu-btn" class="animated drop">
+    <span></span>
+  </a>
+  <nav id="menu-box" class="menu__box animated drop">
+    <ul>
+      <li>
+        <a class="menu__item" href="{{ t.home_url | prepend: site.baseurl }}" aria-label="Home">
+          <svg class="social-svg" height="20" width="20" style="margin: -1px 0; padding: 0 3px; overflow: hidden; display: block;" >
+            <use xlink:href="{{ "/assets/img/solid.svg#home" | prepend: site.baseurl }}"></use>
+          </svg>
+        </a>
+      </li>
+      {% if site.show_aboutme_card %}<li><a class="menu__item" href="{{ section_base }}#about-me-section">{{ t.menu_about }}</a></li>{% endif %}
+      {% if site.show_skills_card %}<li><a class="menu__item" href="{{ section_base }}#skills-section">{{ t.menu_skills }}</a></li>{% endif %}
+      {% if site.show_timeline_card %}<li><a class="menu__item" href="{{ section_base }}#timeline-section">{{ t.menu_timeline }}</a></li>{% endif %}
+      {% if site.show_projects_card %}<li><a class="menu__item" href="{{ section_base }}#github-projects">{{ t.menu_projects }}</a></li>{% endif %}
+      {% if site.show_contact_card %}<li><a class="menu__item" href="{{ section_base }}#contact-section">{{ t.menu_contact }}</a></li>{% endif %}
+      {% if site.show_blog %}<li><a class="menu__item" href="{{ t.blog_url | prepend: site.baseurl }}">{{ t.menu_blog }}</a></li>{% endif %}
+
+      {% for other_lang in site.languages %}
+        {% if other_lang != lang %}
+          {%- assign ot = site.data.i18n[other_lang] -%}
+          {%- assign counterpart = translations | where: 'lang', other_lang | first -%}
+          {%- if counterpart -%}
+            {%- assign switch_url = counterpart.url -%}
+          {%- elsif page.layout == 'post' or page.layout == 'blog' -%}
+            {%- assign switch_url = ot.blog_url -%}
+          {%- else -%}
+            {%- assign switch_url = ot.home_url -%}
+          {%- endif -%}
+          <li>
+            <a class="menu__item menu__lang" href="{{ switch_url | prepend: site.baseurl }}"
+              hreflang="{{ other_lang }}" lang="{{ other_lang }}" title="{{ ot.language_name }}">{{ other_lang | upcase }}</a>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </nav>
+</div>

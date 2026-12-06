@@ -1,0 +1,162 @@
+/* Blog and language switch */
+
+// Pages other than the homepage have no preloader to unlock scrolling
+// (see _general.scss and fadeOutPreloader in app.js).
+html.page-inner {
+  overflow-y: auto;
+}
+
+// The fixed menu bar would otherwise cover the top of the first card.
+html.page-inner .layout {
+  padding-top: 3.5rem;
+}
+
+.menu__lang {
+  font-family: $font-family-h1;
+  font-style: normal;
+  letter-spacing: 0.08em;
+  color: $accent-color;
+}
+
+/* Post list */
+
+.post-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.post-item {
+  border-radius: 0.75rem;
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.25rem;
+}
+
+.post-item-link {
+  color: $text-color;
+  font-family: $font-family-h1;
+  font-size: 1.15rem;
+  font-weight: $font-weight-strong;
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    color: $accent-color;
+  }
+}
+
+.post-meta {
+  align-items: center;
+  color: $lesserwhite;
+  display: flex;
+  font-size: small;
+  gap: 0.6rem;
+  margin-top: 0.35rem;
+}
+
+.post-lang {
+  border: 1px solid $lightblue;
+  border-radius: $border-radius;
+  color: $accent-color;
+  font-size: x-small;
+  letter-spacing: 0.08em;
+  padding: 0.05rem 0.35rem;
+}
+
+.post-excerpt {
+  margin: 0.6rem 0 0;
+}
+
+/* Single post */
+
+.post {
+  padding: 1.5rem 1.5rem 2rem;
+}
+
+.post-header {
+  margin-bottom: 1.5rem;
+  text-align: center;
+
+  .post-meta {
+    justify-content: center;
+  }
+}
+
+.post-title {
+  color: $primary-color;
+  font-size: 1.75rem;
+  line-height: 2.25rem;
+  margin: 0.5rem 0;
+}
+
+.post-translation {
+  font-size: small;
+  margin: 0.75rem 0 0;
+}
+
+.post-content {
+  font-size: 1.1rem;
+  line-height: 1.7;
+
+  h2 {
+    font-size: 1.4rem;
+    line-height: 1.8rem;
+    margin-top: 2rem;
+  }
+
+  h3 {
+    color: $accent-color;
+    margin-top: 1.5rem;
+  }
+
+  a {
+    color: $link-color;
+  }
+
+  img {
+    border-radius: 0.5rem;
+    display: block;
+    margin: 1rem auto;
+    max-width: 100%;
+  }
+
+  blockquote {
+    border-left: 3px solid $primary-color;
+    color: $lesserwhite;
+    margin: 1rem 0;
+    padding: 0.25rem 1rem;
+  }
+
+  code {
+    background: $darkblue-transparent;
+    border-radius: $border-radius;
+    font-size: 0.9em;
+    padding: 0.1rem 0.3rem;
+  }
+
+  pre {
+    background: $darkblue-transparent;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    padding: 1rem;
+
+    code {
+      background: none;
+      padding: 0;
+    }
+  }
+}
+
+.post-footer {
+  margin-top: 2.5rem;
+}
+
+@media only screen and (max-width: $small-screen) {
+  .post {
+    padding: 1rem 0.75rem 1.5rem;
+  }
+
+  .post-content {
+    font-size: 1rem;
+  }
+}

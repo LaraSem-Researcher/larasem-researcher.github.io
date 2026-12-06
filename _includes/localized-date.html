@@ -1,0 +1,12 @@
+{%- comment -%}
+  Prints include.date with month names in the page's language:
+  "March 5, 2026" in English, "5 maart 2026" in Dutch.
+  (Liquid's own `date` filter only knows English month names.)
+{%- endcomment -%}
+{%- assign month_index = include.date | date: '%-m' | minus: 1 -%}
+{%- assign month_name = t.months[month_index] -%}
+{%- assign day = include.date | date: '%-d' -%}
+{%- assign year = include.date | date: '%Y' -%}
+<time datetime="{{ include.date | date_to_xmlschema }}">
+  {%- if lang == 'en' -%}{{ month_name }} {{ day }}, {{ year }}{%- else -%}{{ day }} {{ month_name }} {{ year }}{%- endif -%}
+</time>

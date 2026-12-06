@@ -1,0 +1,52 @@
+# Nederlandse interfaceteksten. Elke sleutel uit en.yml moet hier ook staan.
+
+language_name: Nederlands
+home_url: /nl/
+blog_url: /nl/blog/
+
+# Head
+description: OLZK's persoonlijke website
+
+# Landing page
+typing_text: Onderzoeker
+scroll_hint: scroll naar beneden voor meer...
+
+# Menu
+menu_about: Over mij
+menu_skills: Vaardigheden
+menu_timeline: Tijdlijn
+menu_projects: Projecten
+menu_contact: Contact
+menu_blog: Blog
+switch_to: English
+
+# Sections
+about_me_title: Over mij
+skills_title: Vaardigheden
+skills_all: Alles
+skills_languages: Talen
+skills_frameworks: Omgevingen
+skills_tools: Tools
+timeline_title: Opleiding & Ervaring
+timeline_resume_before: Meer informatie vind je in mijn
+timeline_resume_link: cv
+timeline_education: Opleiding
+timeline_experience: Ervaring
+projects_title: Projecten
+os_projects_title: Github-projecten
+project_website: Website
+contact_title: Contact
+contact_description: Neem gerust contact met me op.
+
+# Blog
+blog_title: Blog
+blog_intro: Berichten in het Nederlands en het Engels.
+blog_empty: Nog geen berichten.
+read_in_this_language: Lees dit in het Nederlands
+blog_back: Alle berichten
+months: [januari, februari, maart, april, mei, juni, juli, augustus, september, oktober, november, december]
+
+# Footer
+footer_built_with: Gemaakt met
+footer_powered_by: en draait op
+footer_design_by: Ontwerp, interactiviteit en mobiele verbeteringen door

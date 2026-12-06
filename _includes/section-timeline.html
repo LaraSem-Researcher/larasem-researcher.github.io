@@ -1,8 +1,18 @@
-<h2 id="timeline-section" class="title">{{site.timeline_title}}</h2>
+{%- comment -%}
+  Each timeline field can have a Dutch version with an `_nl` suffix
+  (title_nl, date_nl, subtitle_nl, and tag_nl inside tags). Anything without
+  one falls back to the English field, so a missing translation never leaves
+  a gap.
+{%- endcomment -%}
+{%- assign title_key = 'title_' | append: lang -%}
+{%- assign date_key = 'date_' | append: lang -%}
+{%- assign subtitle_key = 'subtitle_' | append: lang -%}
+{%- assign tag_key = 'tag_' | append: lang -%}
+<h2 id="timeline-section" class="title">{{ t.timeline_title }}</h2>
 <p class="subtitle">
-  For more information, have a look at my
-  <a class="highlight-link" href="{{site.cv_download_link}}" target="_blank" rel="noreferrer">
-    resume
+  {{ t.timeline_resume_before }}
+  <a class="highlight-link" href="{{ site.cv_download_link | prepend: site.baseurl }}" target="_blank" rel="noreferrer">
+    {{ t.timeline_resume_link }}
   </a>.
 </p>
 
@@ -11,68 +21,46 @@
   <input type="checkbox" id="filter-experience" />
 
   <div class="timeline-filter">
-    <label class="filter-button neumorphism-button" for="filter-education">Education</label>
-    <label class="filter-button neumorphism-button" for="filter-experience">Experience</label>
+    <label class="filter-button neumorphism-button" for="filter-education">{{ t.timeline_education }}</label>
+    <label class="filter-button neumorphism-button" for="filter-experience">{{ t.timeline_experience }}</label>
   </div>
 
   <div class="timeline-wrapper">
     <ul class="timeline">
 
       {% for event in site.data.timeline %}
-        {% if event.timeline-side == 'left' %}
-          <li class="timeline-entry-left">
-            <div class="direction-l">
-              <div class="flag-wrapper">
-                <span class="hexagon"></span>
-                <span class="flag neumorphism-button" data-aos="zoom-in-right">
-                  <a href="{{event.title-url}}" target="_blank" rel="noreferrer">
-                    <span>{{event.title}}</span>
-                  </a>
-                </span>
-                <span class="time-wrapper" data-aos="zoom-in-right">
-                  <span class="time neumorphism-card">{{event.date}}</span>
-                </span>
-              </div>
-              <div class="desc neumorphism-card" data-aos="zoom-in-right">
-                {{event.subtitle}}
-                {% if event.tags %}
-                  <div class="tag-wrapper">
-                    {% for tag in event.tags %}
-                      <span class="tag neumorphism-card">{{tag.tag}}</span>
-                    {% endfor %}
-                  </div>
-                {% endif %}
-              </div>
+        {%- if event.timeline-side == 'left' -%}
+          {%- assign side = 'left' -%}{%- assign dir = 'l' -%}{%- assign aos = 'zoom-in-right' -%}
+        {%- elsif event.timeline-side == 'right' -%}
+          {%- assign side = 'right' -%}{%- assign dir = 'r' -%}{%- assign aos = 'zoom-in-left' -%}
+        {%- else -%}
+          {%- continue -%}
+        {%- endif -%}
+        <li class="timeline-entry-{{ side }}">
+          <div class="direction-{{ dir }}">
+            <div class="flag-wrapper">
+              <span class="hexagon"></span>
+              <span class="flag neumorphism-button" data-aos="{{ aos }}">
+                <a href="{{event.title-url}}" target="_blank" rel="noreferrer">
+                  <span>{{ event[title_key] | default: event.title }}</span>
+                </a>
+              </span>
+              <span class="time-wrapper" data-aos="{{ aos }}">
+                <span class="time neumorphism-card">{{ event[date_key] | default: event.date }}</span>
+              </span>
             </div>
-          </li>
-        {% endif %}
-        {% if event.timeline-side == 'right' %}
-          <li class="timeline-entry-right">
-            <div class="direction-r">
-              <div class="flag-wrapper">
-                <span class="hexagon"></span>
-                <span class="flag neumorphism-button" data-aos="zoom-in-left">
-                  <a href="{{event.title-url}}" target="_blank" rel="noreferrer">
-                    <span>{{event.title}}</span>
-                  </a>
-                </span>
-                <span class="time-wrapper" data-aos="zoom-in-left">
-                  <span class="time neumorphism-card">{{event.date}}</span>
-                </span>
-              </div>
-              <div class="desc neumorphism-card" data-aos="zoom-in-left">
-                {{event.subtitle}}
-                {% if event.tags %}
-                  <div class="tag-wrapper">
-                    {% for tag in event.tags %}
-                      <span class="tag neumorphism-card">{{tag.tag}}</span>
-                    {% endfor %}
-                  </div>
-                {% endif %}
-              </div>
+            <div class="desc neumorphism-card" data-aos="{{ aos }}">
+              {{ event[subtitle_key] | default: event.subtitle }}
+              {% if event.tags %}
+                <div class="tag-wrapper">
+                  {% for tag in event.tags %}
+                    <span class="tag neumorphism-card">{{ tag[tag_key] | default: tag.tag }}</span>
+                  {% endfor %}
+                </div>
+              {% endif %}
             </div>
-          </li>
-        {% endif %}
+          </div>
+        </li>
       {% endfor %}
     </ul>
   </div>

@@ -1,48 +1,46 @@
 ### VALUES YOU SHOULD CHANGE ###
 
 # GENERAL SITE SETTINGS
-title: Ozan L. Z. Kiratli, PhD | Bioinformatician 
-description: OLZK's Personal website
+title: Lara Sem, Ph.D. | Researcher
 baseurl: ""
 
+# LANGUAGES
+# The first language is the default and lives at the site root (/);
+# every other language lives under its own folder (/nl/).
+# Interface text for each language is in _data/i18n/<code>.yml.
+languages: ["en", "nl"]
+default_lang: en
+
 # LANDING PAGE
-username: Ozan Linus Zephyr Kiratli, PhD
-typing_text: Bioinformatician
-email: ozankiratli@protonmail.com
-github_username: ozankiratli
+username: Lara Sem, Ph.D.
+email: lara.sem.nl@gmail.com
+github_username: LaraSem-Researcher
 codepen_username: 
 dev_username: 
-linkedin_username: ozankiratli
+linkedin_username: lara-sem-5a5310443
 twitter_username: 
-blog_link: https://ozankiratli.github.io/blog # Full link for the blog
+show_blog: true # The blog lives in this repository: /blog/ and /nl/blog/
 
 # ABOUT ME SECTION
 show_aboutme_card: true
-about_me_title: About Me
 
 # SKILLS SECTION
 show_skills_card: true
-skills_title: Skills
 
 # TIMELINE SECTION
 show_timeline_card: true
-timeline_title: Education & Experience
 cv_download_link: /files/Resume.pdf
 
 # PROJECTS SECTION
 show_projects_card: true
 show_projects: false
-projects_title: Projects
 show_os_projects: true
-os_projects_title: Github Projects
 
 # CONTACT SECTION
 show_contact_card: true
-contact_title: Contact
-contact_description: Feel free to contact me.
 
 # GITHUB-METADATA
-repository: ozankiratli/ozankiratli.github.io
+repository: LaraSem-Researcher/lara_sem.github.io
 projects:
   # Sorting for the non-featured list. One value only:
   #   stars  -> most stars first, most recently pushed breaks ties
@@ -50,38 +48,38 @@ projects:
   sort_by: stars
   # Hand-picked repositories, rendered first and with a tinted card background.
   # These always show, even if they are forks or archived.
-  featured:
-    - PoolSeqFlow
-    - NGS-Pipeline
-    - PAPvault
-    - kodi-fcast-receiver
+  featured: []
   exclude:
     archived: true
     forks: false
-    projects:
-     - blog
-     - hyde
-     - neumorphism
-     - poolseq-resources
-     - ozankiratli.github.io
-     - dotfiles
-     - old_website
-     - DNA-Alignment-Pipeline
-     - i3config
-     - stemlive.github.io
-     - PiHole-BlockLists
-     - host-file.net-backup
-     - List-of-US-States
-     - CoronavirusGraphs_Fits
-     - swayconfig
-     - Template-Project
-     - PiHole-BlockLists
-     - NordVPNonOVPN
-     - tuxisalive
-     - Resume_CSS
-     - haploid-bottleneck
+    projects: []
 
 ### END OF VALUES YOU SHOULD CHANGE ###
+
+# BLOG
+# English posts go in _posts/, Dutch posts in nl/_posts/.
+# Front-matter defaults below give every page its `lang`, and posts their URL.
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: en
+  - scope:
+      path: "nl"
+    values:
+      lang: nl
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:year/:month/:title/
+  - scope:
+      path: "nl"
+      type: posts
+    values:
+      layout: post
+      permalink: /nl/blog/:year/:month/:title/
 
 plugins:
   - "jekyll-github-metadata"
@@ -89,6 +87,8 @@ plugins:
 exclude:
   [
     "_assets",
+    "CLAUDE.md",
+    "scripts",
     "Gemfile",
     "Gemfile.lock",
     "gulpfile.js",

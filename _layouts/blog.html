@@ -1,0 +1,44 @@
+---
+layout: default
+---
+{%- include i18n.html -%}
+{%- comment -%}
+  Blog index, used by blog/index.html and nl/blog/index.html.
+  Both list every post in both languages, newest first, each marked with its
+  language, so readers of either version see everything you write. When a
+  post exists in both languages, only the version in this page's language is
+  listed.
+{%- endcomment -%}
+<div class="layout blog">
+  <section class="card neumorphism-card-big">
+    <h2 class="title">{{ t.blog_title }}</h2>
+    <p class="subtitle">{{ t.blog_intro }}</p>
+
+    {%- assign listed = 0 -%}
+    <ul class="post-list">
+      {% for post in site.posts %}
+        {%- comment -%} Skip a post whose translation in this page's language exists. {%- endcomment -%}
+        {%- if post.ref and post.lang != lang -%}
+          {%- assign own_version = site.posts | where: 'ref', post.ref | where: 'lang', lang | first -%}
+          {%- if own_version -%}{%- continue -%}{%- endif -%}
+        {%- endif -%}
+        {%- assign listed = listed | plus: 1 -%}
+        <li class="post-item neumorphism-card">
+          <a class="post-item-link" href="{{ post.url | prepend: site.baseurl }}" hreflang="{{ post.lang }}">
+            <span class="post-item-title" lang="{{ post.lang }}">{{ post.title }}</span>
+          </a>
+          <div class="post-meta">
+            {% include localized-date.html date=post.date %}
+            <span class="post-lang" title="{{ site.data.i18n[post.lang].language_name }}">{{ post.lang | upcase }}</span>
+          </div>
+          {% if post.excerpt %}
+            <p class="post-excerpt" lang="{{ post.lang }}">{{ post.excerpt | strip_html | strip_newlines | truncate: 220 }}</p>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+    {% if listed == 0 %}
+      <p class="subtitle">{{ t.blog_empty }}</p>
+    {% endif %}
+  </section>
+</div>

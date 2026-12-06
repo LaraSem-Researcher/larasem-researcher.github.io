@@ -1,7 +1,10 @@
 
 
 setTimeout(function() {
-  fadeOutPreloader(document.getElementById('preloader'), 69);
+  var preloader = document.getElementById('preloader');
+  if (preloader) {
+    fadeOutPreloader(preloader, 69);
+  }
 }, 1500);
 
 $(document).ready(function() {
@@ -9,16 +12,24 @@ $(document).ready(function() {
     window.scrollTo(0, 0);
   });
 
-  /* particlesJS.load(@dom-id, @path-json, @callback (optional)); */
-  particlesJS.load('landing', 'assets/particles.json', function() {});
+  // Landing page only: blog pages have no particles or typing text.
+  // The particles config path comes from the page so that it resolves from
+  // /nl/ and /blog/ as well as from the site root.
+  var landing = document.getElementById('landing');
+  if (landing) {
+    /* particlesJS.load(@dom-id, @path-json, @callback (optional)); */
+    particlesJS.load('landing', landing.getAttribute('data-particles'), function() {});
+  }
 
   // Typing Text
   var element = document.getElementById('txt-rotate');
-  var toRotate = element.getAttribute('data-rotate');
-  var period = element.getAttribute('data-period');
-  setTimeout(function() {
-    new TxtRotate(element, JSON.parse(toRotate), period);
-  }, 1500);
+  if (element) {
+    var toRotate = element.getAttribute('data-rotate');
+    var period = element.getAttribute('data-period');
+    setTimeout(function() {
+      new TxtRotate(element, JSON.parse(toRotate), period);
+    }, 1500);
+  }
 
   // INJECT CSS
   var css = document.createElement('style');
@@ -114,6 +125,9 @@ TxtRotate.prototype.tick = function() {
 
 function randomizeOrder() {
   var parent = document.getElementById('skills');
+  if (!parent) {
+    return;
+  }
   var divs = parent.getElementsByTagName('div');
   var frag = document.createDocumentFragment();
 

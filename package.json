@@ -4,7 +4,9 @@
   "description": "",
   "scripts": {
     "dev": "gulp",
-    "prod": "gulp build"
+    "prod": "gulp build",
+    "assets": "node scripts/build-assets.js",
+    "preview": "scripts/preview.sh"
   },
   "author": "Long Do",
   "license": "MIT",

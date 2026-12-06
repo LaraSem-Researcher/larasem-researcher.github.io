@@ -1,14 +1,14 @@
-<h2 id="skills-section" class="title">{{site.skills_title}}</h2>
+<h2 id="skills-section" class="title">{{ t.skills_title }}</h2>
 
 <div id="skills">
   <input type="radio" id="all" name="filter" checked />
-  <label class="filter-button neumorphism-button" for="all">All</label>
+  <label class="filter-button neumorphism-button" for="all">{{ t.skills_all }}</label>
   <input type="radio" id="language" name="filter" />
-  <label class="filter-button neumorphism-button" for="language">Languages</label>
+  <label class="filter-button neumorphism-button" for="language">{{ t.skills_languages }}</label>
   <input type="radio" id="framework" name="filter" />
-  <label class="filter-button neumorphism-button" for="framework">Environments</label>
+  <label class="filter-button neumorphism-button" for="framework">{{ t.skills_frameworks }}</label>
   <input type="radio" id="tool" name="filter" />
-  <label class="filter-button neumorphism-button" for="tool">Tools</label>
+  <label class="filter-button neumorphism-button" for="tool">{{ t.skills_tools }}</label>
 
   {% for language in site.data.skills-languages %}
     <div skill-type="language" skill-weight="{{language.weight}}" data-aos="zoom-in">

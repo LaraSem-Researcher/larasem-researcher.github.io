@@ -1,0 +1,14 @@
+{%- comment -%}
+  Sets `translations`: every page or post that shares this page's `ref`
+  (this page included), i.e. the same content in each language it exists in.
+
+  Pair two versions by giving both the same `ref:` in their front matter.
+  The homepages use `ref: home` and the blog indexes `ref: blog`. A post
+  written in one language only needs no `ref`.
+{%- endcomment -%}
+{%- assign translations = '' | split: '' -%}
+{%- if page.ref -%}
+  {%- assign tr_pages = site.pages | where: 'ref', page.ref -%}
+  {%- assign tr_posts = site.posts | where: 'ref', page.ref -%}
+  {%- assign translations = tr_pages | concat: tr_posts -%}
+{%- endif -%}
