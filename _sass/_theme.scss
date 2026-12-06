@@ -1,75 +1,73 @@
-/* Palette */
+/* Palette: autumn */
 
-$leaf-green: #3cb371;
-$summer-green: #89d652;
-$terminal-green: #00ff66;
-$greenblue: #4fe0b7;
-$main-blue: #60c0ff;
-$lightblue2: #84cdfe;
-$dodger-blue: #1e90ff;
-$darkblue: rgba(37,42,52,1);
-$darkblue-transparent: rgba(27,30,38,0.4);
-$darkblue-lesstransparent: rgba(27,30,38,0.95);
-$darkblue-moretransparent: rgba(54,61,76,0.15);
-$grayblue-transparent: rgba(72,82,102,0.15);
-$grayblue: rgba(72,82,102,1);
-$lightblue: rgba(108,123,153,1);
-$lighterblue: rgba(144,164,204,1);
-$lightblue-transparent: rgba(108,123,153,0.4);
-$lightblue-moretransparent: rgba(108,123,153,0.2);
-$black: #000;
-$black-transparent: rgba(0, 0, 0, 0.5);
-$lesswhite: #eaeaea;
-$lesserwhite: #aeaeae;
-$white: #fff;
-$star-yellow: #ffd166;
+$cream: #FBF3E4;          // warm cream - page background
+$parchment: #F3E3C3;      // parchment - cards
+$bark: #3E2C23;           // dark bark brown - main text
+$soft-brown: #7A5C3E;     // soft brown - secondary text
+$terracotta: #C65D3B;     // terracotta
+$rust: #B7441E;           // rust
+$amber: #E0A32E;          // golden amber - decoration only, too pale for text on cream
+$olive: #737B3B;          // olive
+$burgundy: #6E2638;       // burgundy
+$light-parchment: #F8EBD3; // lighter tone of the parchment - boxes inside cards (no white anywhere)
+
+$bark-transparent: rgba(62, 44, 35, 0.35);
+$bark-faint: rgba(62, 44, 35, 0.12);
+$soft-brown-transparent: rgba(122, 92, 62, 0.35);
+$cream-highlight: rgba(251, 243, 228, 0.8);
+$cream-transparent: rgba(251, 243, 228, 0.4);
+$parchment-transparent: rgba(243, 227, 195, 0.6);
+$burgundy-solid: rgba(110, 38, 56, 0.97);
 
 
-$text-color: $lesswhite !default;
-//$bg-color: $darkgray;
-$bg-color: $darkblue;
+$text-color: $bark !default;
+$muted-color: $soft-brown;
+$bg-color: $cream;
+$code-bg-color: $bark-faint;
+$box-bg-color: $light-parchment;
+$border-color: $soft-brown-transparent;
 
 $card-bg-color: linear-gradient(145deg,
-    $darkblue-moretransparent 15%,
-    $darkblue 80%);
+    $parchment 15%,
+    $cream 80%);
 
 
-$primary-color: $leaf-green;
-$accent-color: $main-blue;
-$link-color: $dodger-blue;
-$skill-color-language: $main-blue;
-$skill-color-framework: $terminal-green;
-$skill-color-tool: $greenblue;
-$education-color: $summer-green;
-$experience-color: $main-blue;
-$shade-color: $black-transparent;
-$hexagon-color: $greenblue;
-$card-big-shadow-dark: $black;
-$card-big-shadow-light: $grayblue;
-$card-shadow-dark: $black;
-$card-shadow-light: $grayblue;
-$button-fill-dark: $darkblue-transparent;
-$button-fill-light: $grayblue-transparent;
-$button-shadow-dark: $black;
-$button-shadow-light: $lightblue-transparent;
+$primary-color: $terracotta;
+$accent-color: $rust;
+$link-color: $rust;
+$skill-color-language: $terracotta;
+$skill-color-framework: $olive;
+$skill-color-tool: $burgundy;
+$education-color: $olive;
+$experience-color: $burgundy;
+$shade-color: rgba(62, 44, 35, 0.15);
+$hexagon-color: $amber;
+$card-big-shadow-dark: $soft-brown-transparent;
+$card-big-shadow-light: $cream;
+$card-shadow-dark: $soft-brown-transparent;
+$card-shadow-light: $cream;
+$button-fill-dark: $parchment-transparent;
+$button-fill-light: $cream-transparent;
+$button-shadow-dark: $soft-brown-transparent;
+$button-shadow-light: $cream-highlight;
 $button-pressed-text: $primary-color;
-$social-icon-fill: $lesswhite;
-$social-icon-circle: $lesswhite;
-$social-hover-fill: $black;
-$social-black-icon: $black;
-$timeline-line-light: $grayblue;
-$timeline-line-lighter: $lightblue;
+$social-icon-fill: $bark;
+$social-icon-circle: $bark;
+$social-hover-fill: $cream;
+$social-black-icon: $bark;
+$timeline-line-light: $soft-brown;
+$timeline-line-lighter: $amber;
 $timeline-arrows-color: $accent-color;
 $timeline-line-color: 
     linear-gradient(to bottom,
     $timeline-line-lighter 50%,
     $timeline-line-light 100%);
 
-$menu-bg-color: $darkblue-lesstransparent;
-$menu-shadow-color: $darkblue-transparent;
+$menu-bg-color: $burgundy-solid;
+$menu-shadow-color: $bark-transparent;
 $menu-box-shadow: 3px 6px 6px $menu-shadow-color;
-$menu-button-color: $lighterblue;
-$menu-button-box-color: $lightblue-transparent;
+$menu-button-color: $cream;
+$menu-button-box-color: $burgundy-solid;
 $menu-button-box-shadow:  
     rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, 
     rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, 
@@ -79,18 +77,18 @@ $menu-button-box-shadow:
     rgba(0, 0, 0, 0.09) 0px 8px 4px, 
     rgba(0, 0, 0, 0.09) 0px 16px 8px, 
     rgba(0, 0, 0, 0.09) 0px 32px 16px;
-$menu-item-color: $lesserwhite;
-$menu-item-highlight-color: $primary-color;
-$menu-item-bg-color: $darkblue-transparent;
-$menu-item-highlight-shadow-color: $lightblue;
-$menu-item-text-shadow-color: $black-transparent;
+$menu-item-color: $cream;
+$menu-item-highlight-color: $amber;
+$menu-item-bg-color: $bark-transparent;
+$menu-item-highlight-shadow-color: $amber;
+$menu-item-text-shadow-color: $bark-transparent;
 $menu-item-text-shadow: 1px 1px 2px $menu-item-text-shadow-color;
 $menu-item-highlight-shadow:  0px 0px 4px $menu-item-highlight-shadow-color;
 
-$preloader-square1: $leaf-green;
-$preloader-square2: $main-blue;
-$preloader-square3: $terminal-green;
-$preloader-square4: $dodger-blue;
+$preloader-square1: $terracotta;
+$preloader-square2: $olive;
+$preloader-square3: $amber;
+$preloader-square4: $burgundy;
 
 $h2-text-shadow: 0.125rem 0.125rem 0.25rem $shade-color;
 $highlight-title-text-shadow: 0.125rem 0.125rem 0.125rem $shade-color;
@@ -128,16 +126,16 @@ $neumorphism-card-big-box-shadow:
 /* Featured project cards are marked by colouring the title and the star/fork
    counts, not by a background tint - a tint light enough to sit under body text
    is too weak to read against the section's own dark gradient. */
-$project-featured-color: $greenblue;
+$project-featured-color: $olive;
 
 /* Star and fork counts read the same on every card, featured or not. */
-$project-stars-color: $star-yellow;
-$project-forks-color: $lesswhite;
+$project-stars-color: $amber;
+$project-forks-color: $soft-brown;
 
 /* The release version is secondary to both the title and the description, so
-   it sits a step dimmer than body text ($lesswhite) rather than at a colour of
+   it sits a step dimmer than body text ($text-color) rather than at a colour of
    its own. Like the star and fork counts, it does not take the featured tint. */
-$project-version-color: $lesserwhite;
+$project-version-color: $soft-brown;
 
 
 

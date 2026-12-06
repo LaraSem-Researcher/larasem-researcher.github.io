@@ -3,7 +3,8 @@
 # > date: Time span
 # > subtitle: The description under the title
 # > tags: List of tags you want to associate with the entry
-# > timeline-side: The side on which you want to display the entry: left or right
+# > section: experience (a job) or education (a degree). Each goes in its own
+#   section on the homepage, in the order of this file.
 #
 # Dutch: add the same field with an `_nl` suffix (title_nl, date_nl,
 # subtitle_nl, and tag_nl inside tags). Fields without one show in English.
@@ -24,16 +25,129 @@
 #     - tag: Javascript
 #     - tag: Ruby
 #     - tag: Rails
-#   timeline-side: right
+#   section: experience
 
+
+# EXPERIENCE (newest first)
+
+- title: Researcher (part-time)
+  title_nl: Onderzoeker (parttime)
+  date: Sep 2026 – Present
+  date_nl: sep 2026 – heden
+  subtitle: <p>Verinorm</p><p>Doorn, The Netherlands</p><p>Research on psychological safety at work</p>
+  subtitle_nl: <p>Verinorm</p><p>Doorn, Nederland</p><p>Onderzoek naar psychologische veiligheid op het werk</p>
+  tags:
+    - tag: R
+    - tag: Data analysis
+      tag_nl: Data-analyse
+    - tag: Data visualisation
+      tag_nl: Datavisualisatie
+    - tag: Qualtrics
+    - tag: Dutch
+      tag_nl: Nederlands
+  section: experience
+
+- title: Organisation Development Analyst
+  title_nl: Analist Organisatieontwikkeling
+  date: 2024 – 2025
+  subtitle: <p>NRG PALLAS</p><p>Alkmaar, The Netherlands</p><p>Worked on the optimization of the organisational change management process which was accepted by the ANVS.</p>
+  subtitle_nl: <p>NRG PALLAS</p><p>Alkmaar, Nederland</p><p>Werkte aan de optimalisatie van het proces voor organisatorisch verandermanagement, dat is goedgekeurd door de ANVS.</p>
+  tags:
+    - tag: Integrated Management System (IMS)
+    - tag: Safety Culture
+      tag_nl: Veiligheidscultuur
+    - tag: Organisational Change Management
+      tag_nl: Organisatorisch verandermanagement
+    - tag: English
+      tag_nl: Engels
+  section: experience
+
+- title: Statistics Tutor
+  title_nl: Begeleider statistiek
+  date: 2023 – 2024
+  subtitle: <p>Studiemeesters</p><p>Amsterdam, The Netherlands</p><p>Tutored bachelor’s and master’s students in statistics and research methods, including thesis supervision, using R, Python and SPSS, covering topics such as t-tests, regression and exploratory factor analysis.</p>
+  subtitle_nl: <p>Studiemeesters</p><p>Amsterdam, Nederland</p><p>Begeleidde bachelor- en masterstudenten bij statistiek, onderzoeksmethoden en hun scriptie, met R, Python en SPSS, over onderwerpen zoals t-toetsen, regressie en exploratieve factoranalyse.</p>
+  tags:
+    - tag: R
+    - tag: Python
+    - tag: SPSS
+    - tag: Statistics
+      tag_nl: Statistiek
+    - tag: Quantitative research
+      tag_nl: Kwantitatief onderzoek
+    - tag: English
+      tag_nl: Engels
+  section: experience
+
+- title: Insight Analyst
+  title_nl: Insight analist
+  date: 2022 – 2023
+  subtitle: <p>Arden University</p><p>Prague, Czechia</p><p>Designed and conducted customer surveys and competitor research. Analysed qualitative and quantitative data and translated the findings into actionable recommendations. Visualised and presented results to support decision-making.</p>
+  subtitle_nl: <p>Arden University</p><p>Praag, Tsjechië</p><p>Ontwierp en voerde klantenenquêtes en concurrentieonderzoek uit. Analyseerde kwalitatieve en kwantitatieve data en vertaalde de bevindingen naar concrete aanbevelingen. Visualiseerde en presenteerde de resultaten ter ondersteuning van besluitvorming.</p>
+  tags:
+    - tag: Python
+    - tag: matplotlib
+    - tag: Data visualisation
+      tag_nl: Datavisualisatie
+    - tag: Quantitative research
+      tag_nl: Kwantitatief onderzoek
+    - tag: English
+      tag_nl: Engels
+  section: experience
+
+- title: Data Analyst
+  title_nl: Data-analist
+  date: 2021 – 2022
+  subtitle: <p>Creative Dock</p><p>Prague, Czechia</p><p>Built and maintained data pipelines in Keboola, with data transformations in Python and storage in PostgreSQL. Conducted exploratory data analysis to generate insights for business stakeholders. Developed interactive dashboards in Qlik Sense. Supported internal research on employee satisfaction and well-being by designing surveys and automating their distribution with Python scripts.</p>
+  subtitle_nl: <p>Creative Dock</p><p>Praag, Tsjechië</p><p>Bouwde en onderhield datapijplijnen in Keboola, met datatransformaties in Python en opslag in PostgreSQL. Voerde verkennende data-analyses uit om inzichten te leveren aan zakelijke belanghebbenden. Ontwikkelde interactieve dashboards in Qlik Sense. Ondersteunde intern onderzoek naar medewerkerstevredenheid en welzijn door enquêtes te ontwerpen en de verspreiding ervan te automatiseren met Python-scripts.</p>
+  tags:
+    - tag: PostgreSQL
+    - tag: Python
+    - tag: Data Analysis
+      tag_nl: Data-analyse
+    - tag: QlikSense BI
+    - tag: Keboola
+    - tag: ETL
+    - tag: Data models
+      tag_nl: Datamodellen
+    - tag: Data visualisation
+      tag_nl: Datavisualisatie
+    - tag: Quantitative research
+      tag_nl: Kwantitatief onderzoek
+    - tag: English
+      tag_nl: Engels
+  section: experience
+
+# EDUCATION (newest first)
 
 - title: Ph.D. in Theoretical and Evolutionary Biology
   title_nl: Ph.D. in Theoretische en evolutionaire biologie
   title-url: https://cuni.cz/
   date: 2023
-  subtitle: <p>Charles University</p><p>Prague, Czechia</p>
-  subtitle_nl: <p>Charles University</p><p>Praag, Tsjechië</p>
-  timeline-side: left
+  subtitle: <p>Charles University</p><p>Prague, Czechia</p><p>Designed and conducted empirical studies, from formulating research questions to data collection. Carried out statistical analyses (e.g., linear mixed-model analysis) and data visualisations in R and Python. Presented findings at international conferences and co-authored peer-reviewed articles. Co-organised the PTNCE conference (2019).</p>
+  subtitle_nl: <p>Charles University</p><p>Praag, Tsjechië</p><p>Ontwierp en voerde empirische studies uit, van het formuleren van onderzoeksvragen tot de dataverzameling. Voerde statistische analyses uit (bijv. lineaire mixed-model-analyse) en maakte datavisualisaties in R en Python. Presenteerde bevindingen op internationale congressen en was co-auteur van peer-reviewed artikelen. Was medeorganisator van het PTNCE-congres (2019).</p>
+  tags:
+    - tag: R
+    - tag: Python
+    - tag: Research
+      tag_nl: Onderzoek
+    - tag: Data analysis
+      tag_nl: Data-analyse
+    - tag: Data visualisation
+      tag_nl: Datavisualisatie
+    - tag: Survey
+      tag_nl: Enquêtes
+    - tag: Statistics
+      tag_nl: Statistiek
+    - tag: Academic Writing
+      tag_nl: Academisch schrijven
+    - tag: Academic Presentation
+      tag_nl: Academisch presenteren
+    - tag: Conference Organisation
+      tag_nl: Congresorganisatie
+    - tag: English
+      tag_nl: Engels
+  section: education
 
 - title: MS in Cognitive Science
   title_nl: MS in Cognitiewetenschap
@@ -41,7 +155,7 @@
   date: 2017
   subtitle: <p>Middle East Technical University</p><p>Ankara, Turkey</p>
   subtitle_nl: <p>Middle East Technical University</p><p>Ankara, Turkije</p>
-  timeline-side: left
+  section: education
 
 - title: MSc in Social Psychology and Its Applications
   title_nl: MSc in Toegepaste sociale psychologie
@@ -49,7 +163,7 @@
   date: 2013
   subtitle: <p>Rijksuniversiteit Groningen</p><p>Groningen, The Netherlands</p>
   subtitle_nl: <p>Rijksuniversiteit Groningen</p><p>Groningen, Nederland</p>
-  timeline-side: left
+  section: education
 
 - title: BS in Psychology
   title_nl: BS in Psychologie
@@ -57,4 +171,12 @@
   date: 2012
   subtitle: <p>Middle East Technical University</p><p>Ankara, Turkey</p>
   subtitle_nl: <p>Middle East Technical University</p><p>Ankara, Turkije</p>
-  timeline-side: left
+  section: education
+
+- title: Erasmus, BS in Psychology
+  title_nl: Erasmus, BS in Psychologie
+  title-url: https://www.rug.nl/
+  date: 2011
+  subtitle: <p>Rijksuniversiteit Groningen</p><p>Groningen, The Netherlands</p>
+  subtitle_nl: <p>Rijksuniversiteit Groningen</p><p>Groningen, Nederland</p>
+  section: education

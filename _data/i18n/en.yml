@@ -16,7 +16,8 @@ scroll_hint: scroll down for more...
 # Menu
 menu_about: About
 menu_skills: Skills
-menu_timeline: Timeline
+menu_experience: Experience
+menu_education: Education
 menu_projects: Projects
 menu_contact: Contact
 menu_blog: Blog
@@ -25,15 +26,8 @@ switch_to: Nederlands  # label of the link that switches to the OTHER language
 # Sections
 about_me_title: About Me
 skills_title: Skills
-skills_all: All
-skills_languages: Languages
-skills_frameworks: Environments
-skills_tools: Tools
-timeline_title: Education & Experience
-timeline_resume_before: For more information, have a look at my
-timeline_resume_link: resume
-timeline_education: Education
-timeline_experience: Experience
+experience_title: Experience
+education_title: Education
 projects_title: Projects
 os_projects_title: Github Projects
 project_website: Website

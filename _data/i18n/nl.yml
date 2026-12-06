@@ -14,7 +14,8 @@ scroll_hint: scroll naar beneden voor meer...
 # Menu
 menu_about: Over mij
 menu_skills: Vaardigheden
-menu_timeline: Tijdlijn
+menu_experience: Ervaring
+menu_education: Opleiding
 menu_projects: Projecten
 menu_contact: Contact
 menu_blog: Blog
@@ -23,15 +24,8 @@ switch_to: English
 # Sections
 about_me_title: Over mij
 skills_title: Vaardigheden
-skills_all: Alles
-skills_languages: Talen
-skills_frameworks: Omgevingen
-skills_tools: Tools
-timeline_title: Opleiding & Ervaring
-timeline_resume_before: Meer informatie vind je in mijn
-timeline_resume_link: cv
-timeline_education: Opleiding
-timeline_experience: Ervaring
+experience_title: Ervaring
+education_title: Opleiding
 projects_title: Projecten
 os_projects_title: Github-projecten
 project_website: Website

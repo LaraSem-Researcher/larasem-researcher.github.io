@@ -1,60 +1,11 @@
-/* Timeline Section */
+/* Timeline sections (Experience and Education) */
 
-#timeline {
-  input[type="checkbox"] {
-    display: none;
-  }
-
-  #filter-education:checked ~ .timeline-filter label[for="filter-education"],
-  #filter-experience:checked ~ .timeline-filter label[for="filter-experience"] {
-    @include neumorphism-button-pressed();
-  }
-
-  #filter-education:checked ~ #filter-experience:not(:checked) ~ .timeline-wrapper .timeline-entry-right {
-    display: none;
-  }
-
-  #filter-education:not(:checked) ~ #filter-experience:checked ~ .timeline-wrapper .timeline-entry-left {
-    display: none;
-  }
-}
-
-.timeline-filter {
-  display: flex;
-  justify-content: center;
-  gap: 0.5rem;
-  margin-bottom: 1rem;
-
-  .filter-button {
-    font-family: $font-family-h1;
-    border-radius: 0.25rem;
-    cursor: pointer;
-    margin: 0 0.25rem 1rem;
-    padding: 0.25rem 0.5rem;
-    text-align: center;
-    width: 40%;
-    transition: 0.75s;
-
-    &:hover {
-      letter-spacing: 0.15rem;
-    }
-  }
-
-  label[for="filter-education"] {
-    color: $education-color;
-  }
-
-  label[for="filter-experience"] {
-    color: $experience-color;
-  }
-}
-
-.timeline-entry-left .flag a {
-  color: $education-color;
-}
-
-.timeline-entry-right .flag a {
+.timeline-experience .flag a {
   color: $experience-color;
+}
+
+.timeline-education .flag a {
+  color: $education-color;
 }
 
 .timeline-wrapper {
@@ -63,6 +14,7 @@
     line-height: 1rem;
     padding: 0;
     position: relative;
+    isolation: isolate; // keeps the line (z-index -1) in front of the card's background
   }
 
   .timeline:before {
@@ -102,7 +54,9 @@
   }
 
   .flag {
-    background: $bg-color;
+    display: inline-block; // a long title wraps inside one box instead of splitting it
+    max-width: 100%;
+    background: $box-bg-color;
     border-radius: 0.25rem;
     font-size: medium;
     font-weight: $font-weight-strong;
@@ -143,7 +97,7 @@
   }
 
   .time {
-    background: $bg-color;
+    background: $box-bg-color;
     border-radius: 0.25rem;
     display: inline-block;
     padding: .6rem .4rem;
@@ -152,7 +106,7 @@
 
   .desc {
     font-size: medium;
-    background: $bg-color;
+    background: $box-bg-color;
     line-height: 1.2rem;
     border-radius: 0.25rem;
     margin: 0.025em 0 0 0.1rem;

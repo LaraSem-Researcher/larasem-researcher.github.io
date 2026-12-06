@@ -15,7 +15,7 @@ html.page-inner .layout {
   font-family: $font-family-h1;
   font-style: normal;
   letter-spacing: 0.08em;
-  color: $accent-color;
+  color: $menu-item-highlight-color;
 }
 
 /* Post list */
@@ -47,7 +47,7 @@ html.page-inner .layout {
 
 .post-meta {
   align-items: center;
-  color: $lesserwhite;
+  color: $muted-color;
   display: flex;
   font-size: small;
   gap: 0.6rem;
@@ -55,7 +55,7 @@ html.page-inner .layout {
 }
 
 .post-lang {
-  border: 1px solid $lightblue;
+  border: 1px solid $border-color;
   border-radius: $border-radius;
   color: $accent-color;
   font-size: x-small;
@@ -122,20 +122,20 @@ html.page-inner .layout {
 
   blockquote {
     border-left: 3px solid $primary-color;
-    color: $lesserwhite;
+    color: $muted-color;
     margin: 1rem 0;
     padding: 0.25rem 1rem;
   }
 
   code {
-    background: $darkblue-transparent;
+    background: $code-bg-color;
     border-radius: $border-radius;
     font-size: 0.9em;
     padding: 0.1rem 0.3rem;
   }
 
   pre {
-    background: $darkblue-transparent;
+    background: $code-bg-color;
     border-radius: 0.5rem;
     overflow-x: auto;
     padding: 1rem;

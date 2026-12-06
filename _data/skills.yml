@@ -1,0 +1,72 @@
+# Skills word cloud on the homepage.
+# > name: the skill as shown on the English site
+# > name_nl: the Dutch version (optional; without it the English name shows)
+# > weight: word size, 1 (smallest) to 5 (biggest)
+
+- name: Python
+  weight: 4
+
+- name: R
+  weight: 4
+
+- name: Data analysis
+  name_nl: Data-analyse
+  weight: 3
+
+- name: Data visualisation
+  name_nl: Datavisualisatie
+  weight: 4
+
+- name: Quantitative research
+  name_nl: Kwantitatief onderzoek
+  weight: 3
+
+- name: Statistics
+  name_nl: Statistiek
+  weight: 2
+
+- name: SPSS
+  weight: 2
+
+- name: Qualtrics
+  weight: 2
+
+- name: matplotlib
+  weight: 2
+
+- name: PostgreSQL
+  weight: 2
+
+- name: QlikSense BI
+  weight: 2
+
+- name: Keboola
+  weight: 2
+
+- name: ETL
+  weight: 2
+
+- name: Data models
+  name_nl: Datamodellen
+  weight: 2
+
+- name: Safety Culture
+  name_nl: Veiligheidscultuur
+  weight: 2
+
+
+- name: Research
+  name_nl: Onderzoek
+  weight: 2
+
+- name: Survey
+  name_nl: Enquêtes
+  weight: 2
+
+- name: Academic Writing
+  name_nl: Academisch schrijven
+  weight: 2
+
+- name: Academic Presentation
+  name_nl: Academisch presenteren
+  weight: 2

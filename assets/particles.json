@@ -8,7 +8,7 @@
       }
     },
     "color": {
-      "value": ["#00ff66"]
+      "value": ["#E0A32E", "#C65D3B", "#737B3B"]
     },
     "shape": {
       "type": "circle",
@@ -42,7 +42,7 @@
     },
     "line_linked": {
       "enable": true,
-      "color":"#007bb6",
+      "color":"#7A5C3E",
       "distance":600,
       "opacity": 0.5
 

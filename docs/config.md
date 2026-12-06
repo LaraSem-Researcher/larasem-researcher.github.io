@@ -52,8 +52,6 @@
 * `show_timeline_card`:
   * setting this to **true**, will display the Timeline section
   * setting this to **false**, will omit the Timeline section
-* `timeline_title`: The will be displayed as the title in the Timeline section
-* `cv_download_link`: The link where you host your cv.
 
 ## Projects Section
 

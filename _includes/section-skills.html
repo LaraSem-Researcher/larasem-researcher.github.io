@@ -1,28 +1,17 @@
+{%- comment -%}
+  The skills word cloud. Skills come from _data/skills.yml; a `name_nl`
+  field gives the Dutch name, otherwise the English name shows.
+{%- endcomment -%}
+{%- assign name_key = 'name_' | append: lang -%}
 <h2 id="skills-section" class="title">{{ t.skills_title }}</h2>
 
 <div id="skills">
-  <input type="radio" id="all" name="filter" checked />
-  <label class="filter-button neumorphism-button" for="all">{{ t.skills_all }}</label>
-  <input type="radio" id="language" name="filter" />
-  <label class="filter-button neumorphism-button" for="language">{{ t.skills_languages }}</label>
-  <input type="radio" id="framework" name="filter" />
-  <label class="filter-button neumorphism-button" for="framework">{{ t.skills_frameworks }}</label>
-  <input type="radio" id="tool" name="filter" />
-  <label class="filter-button neumorphism-button" for="tool">{{ t.skills_tools }}</label>
-
-  {% for language in site.data.skills-languages %}
-    <div skill-type="language" skill-weight="{{language.weight}}" data-aos="zoom-in">
-      {{language.name}}
-    </div>
-  {% endfor %}
-  {% for framework in site.data.skills-frameworks %}
-    <div skill-type="framework" skill-weight="{{framework.weight}}" data-aos="zoom-in">
-      {{framework.name}}
-    </div>
-  {% endfor %}
-  {% for tool in site.data.skills-tools %}
-    <div skill-type="tool" skill-weight="{{tool.weight}}" data-aos="zoom-in">
-      {{tool.name}}
+  {%- comment -%} skill-type only picks the colour: the three colours take turns. {%- endcomment -%}
+  {% assign skill_colours = "language,framework,tool" | split: "," %}
+  {% for skill in site.data.skills %}
+    {%- assign colour_index = forloop.index0 | modulo: 3 -%}
+    <div skill-type="{{ skill_colours[colour_index] }}" skill-weight="{{ skill.weight }}" data-aos="zoom-in">
+      {{ skill[name_key] | default: skill.name }}
     </div>
   {% endfor %}
 </div>

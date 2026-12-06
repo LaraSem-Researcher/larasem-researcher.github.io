@@ -21,7 +21,8 @@
       </li>
       {% if site.show_aboutme_card %}<li><a class="menu__item" href="{{ section_base }}#about-me-section">{{ t.menu_about }}</a></li>{% endif %}
       {% if site.show_skills_card %}<li><a class="menu__item" href="{{ section_base }}#skills-section">{{ t.menu_skills }}</a></li>{% endif %}
-      {% if site.show_timeline_card %}<li><a class="menu__item" href="{{ section_base }}#timeline-section">{{ t.menu_timeline }}</a></li>{% endif %}
+      {% if site.show_timeline_card %}<li><a class="menu__item" href="{{ section_base }}#experience-section">{{ t.menu_experience }}</a></li>{% endif %}
+      {% if site.show_timeline_card %}<li><a class="menu__item" href="{{ section_base }}#education-section">{{ t.menu_education }}</a></li>{% endif %}
       {% if site.show_projects_card %}<li><a class="menu__item" href="{{ section_base }}#github-projects">{{ t.menu_projects }}</a></li>{% endif %}
       {% if site.show_contact_card %}<li><a class="menu__item" href="{{ section_base }}#contact-section">{{ t.menu_contact }}</a></li>{% endif %}
       {% if site.show_blog %}<li><a class="menu__item" href="{{ t.blog_url | prepend: site.baseurl }}">{{ t.menu_blog }}</a></li>{% endif %}

@@ -20,39 +20,17 @@ Example of a project:
     - tag: Node
 ```
 
-## skills-frameworks.yml
+## skills.yml
 
-* `name`: Name of your framework
-* `weight`: Describes how good you know the framework - values from 1 up to 5
+* `name`: Name of the skill
+* `name_nl`: Dutch name (optional; the English name shows without it)
+* `weight`: Word size in the cloud - values from 1 up to 5
 
-Example of a framework:
-
-```yml
-- name: Jekyll
-  weight: 3
-```
-
-## skills-languages.yml
-
-* `name`: Name of your programming language
-* `weight`: Describes how good you know the language - values from 1 up to 5
-
-Example of a language:
+Example of a skill:
 
 ```yml
-- name: CSS
-  weight: 3
-```
-
-## skills-tools.yml
-
-* `name`: Name of your dev tool
-* `weight`: Describes how good you know the tool - values from 1 up to 5
-
-Example of a dev tool:
-
-```yml
-- name: Git
+- name: Data analysis
+  name_nl: Data-analyse
   weight: 3
 ```
 
@@ -63,7 +41,7 @@ Example of a dev tool:
 * `date`: Time span
 * `subtitle`: The description under the title
 * `tags`: List of tags you want to associate with the entry
-* `timeline-side`: The side on which you want to display the entry - left or right
+* `section`: `experience` or `education`; each has its own section on the homepage, and entries alternate left and right
 
 Example of a timeline entry:
 
@@ -77,5 +55,5 @@ Example of a timeline entry:
     - tag: Javascript
     - tag: Ruby
     - tag: Rails
-  timeline-side: right
+  section: experience
 ```

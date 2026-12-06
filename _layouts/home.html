@@ -22,7 +22,10 @@ layout: default
   {% endif %}
   {%if site.show_timeline_card %}
     <section class="card neumorphism-card-big">
-      {% include section-timeline.html %}
+      {% include section-timeline.html section="experience" %}
+    </section>
+    <section class="card neumorphism-card-big">
+      {% include section-timeline.html section="education" %}
     </section>
   {% endif %}
   {%if site.show_projects_card %}

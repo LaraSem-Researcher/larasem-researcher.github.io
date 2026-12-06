@@ -29,7 +29,6 @@ show_skills_card: true
 
 # TIMELINE SECTION
 show_timeline_card: true
-cv_download_link: /files/Resume.pdf
 
 # PROJECTS SECTION
 show_projects_card: true
