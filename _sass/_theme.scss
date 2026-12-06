@@ -9,6 +9,7 @@ $rust: #B7441E;           // rust
 $amber: #E0A32E;          // golden amber - decoration only, too pale for text on cream
 $olive: #737B3B;          // olive
 $burgundy: #6E2638;       // burgundy
+$heading-brown: #7A3E2A;  // deep brown-red - section headings
 $light-parchment: #F8EBD3; // lighter tone of the parchment - boxes inside cards (no white anywhere)
 
 $bark-transparent: rgba(62, 44, 35, 0.35);
@@ -33,6 +34,7 @@ $card-bg-color: linear-gradient(145deg,
 
 
 $primary-color: $terracotta;
+$heading-color: $heading-brown;
 $accent-color: $rust;
 $link-color: $rust;
 $skill-color-language: $terracotta;

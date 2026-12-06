@@ -54,14 +54,15 @@
   }
 
   .flag {
+    font-family: $font-family-h1;
     display: inline-block; // a long title wraps inside one box instead of splitting it
     max-width: 100%;
     background: $box-bg-color;
     border-radius: 0.25rem;
     font-size: medium;
     font-weight: $font-weight-strong;
-    padding: 0.5rem 0.5rem;
-    line-height: 2.3rem;
+    padding: 0.6rem 0.75rem;
+    line-height: 1.35;
 
     span {
       position: relative;
@@ -202,7 +203,7 @@
   
     .flag {
       font-size: medium;
-      padding: 0.2rem ;
+      padding: 0.5rem 0.6rem;
     }
   
     .time-wrapper {

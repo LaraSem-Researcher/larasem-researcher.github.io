@@ -1,95 +1,48 @@
-/*!
- *  Hack typeface https://github.com/source-foundry/Hack
- *  License: https://github.com/source-foundry/Hack/blob/master/LICENSE.md
+/*
+ * Fonts, stored in this site (assets/fonts/) so visitors' browsers never
+ * contact Google. Both are free (SIL Open Font License), from Google Fonts:
+ *   Fraunces - headings, name, timeline titles
+ *   Inter    - body text, menu, tags
+ * Each comes as two files: "latin" (English, Dutch, most Western European
+ * letters) and "latin-ext" (extra letters such as Czech and Turkish ones).
+ * The browser downloads latin-ext only when a page needs one of its letters.
  */
-/* FONT PATHS
- * -------------------------- */
+
+$latin-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+$latin-ext-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+
 @font-face {
-  font-family: 'Hack';
-  src: url('../fonts/hack-regular.woff2?sha=3114f1256') format('woff2'), url('../fonts/hack-regular.woff?sha=3114f1256') format('woff');
-  font-weight: 400;
+  font-family: 'Fraunces';
+  src: url('../fonts/Fraunces-latin-ext.woff2') format('woff2');
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
+  unicode-range: $latin-ext-range;
 }
 
 @font-face {
-  font-family: 'Hack';
-  src: url('../fonts/hack-bold.woff2?sha=3114f1256') format('woff2'), url('../fonts/hack-bold.woff?sha=3114f1256') format('woff');
-  font-weight: 700;
+  font-family: 'Fraunces';
+  src: url('../fonts/Fraunces-latin.woff2') format('woff2');
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
+  unicode-range: $latin-range;
 }
 
 @font-face {
-  font-family: 'Hack';
-  src: url('../fonts/hack-italic.woff2?sha=3114f1256') format('woff2'), url('../fonts/hack-italic.woff?sha=3114f1256') format('woff');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Hack';
-  src: url('../fonts/hack-bolditalic.woff2?sha=3114f1256') format('woff2'), url('../fonts/hack-bolditalic.woff?sha=3114f1256') format('woff');
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-
-@font-face {
-  font-family: 'Ubuntu Mono';
-  src: url('../fonts/UbuntuMono-Regular.woff2') format('woff2'), url('../fonts/UbuntuMono-Regular.woff') format('woff');
-  font-weight: 400;
+  font-family: 'Inter';
+  src: url('../fonts/Inter-latin-ext.woff2') format('woff2');
+  font-weight: 400 700;
   font-style: normal;
   font-display: swap;
+  unicode-range: $latin-ext-range;
 }
 
 @font-face {
-  font-family: 'Montserrat';
-  src: url('../fonts/Montserrat-VariableFont_wght.woff2') format('woff2-variations');
-  font-weight: 100 900;  // Range of weights supported
-  font-style: normal;  // Range from normal to italic
+  font-family: 'Inter';
+  src: url('../fonts/Inter-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
   font-display: swap;
-}
-
-@font-face {
-  font-family: 'Montserrat';
-  src: url('../fonts/Montserrat-Italic-VariableFont_wght.woff2') format('woff2-variations');
-  font-weight: 100 900;  // Range of weights supported
-  font-style: italic;  // Range from normal to italic
-  font-display: swap;
-}
-
-
-@font-face {
-  font-family: 'Source Sans Pro';
-  src: url('../fonts/SourceSansPro-VariableFont_wght.woff2') format('woff2-variations');
-  font-weight: 100 900;  // Range of weights supported
-  font-style: normal;  // Range from normal to italic
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Source Sans Pro';
-  src: url('../fonts/SourceSansPro-Italic-VariableFont_wght.woff2') format('woff2-variations');
-  font-weight: 100 900;  // Range of weights supported
-  font-style: italic;  // Range from normal to italic
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Lora';
-  src: url('../fonts/Lora-VariableFont_wght.woff2') format('woff2-variations');
-  font-weight: 100 900;  // Range of weights supported
-  font-style: normal;  // Range from normal to italic
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Lora';
-  src: url('../fonts/Lora-Italic-VariableFont_wght.woff2') format('woff2-variations');
-  font-weight: 100 900;  // Range of weights supported
-  font-style: italic;  // Range from normal to italic
-  font-display: swap;
+  unicode-range: $latin-range;
 }

@@ -20,13 +20,14 @@ h1 {
   font-size: $font-size-h1;
   font-family: $font-family-h1;
   font-weight: $font-weight-strong;
+  letter-spacing: -0.015em;
   line-height: $h1-line-height;
 }
 
 h2 {
-  color: $primary-color;
+  color: $heading-color;
   font-family: $font-family-h2;
-  font-style: italic;
+  letter-spacing: -0.015em;
   font-size: $font-size-h2;
   font-weight: $font-weight-strong;
   text-shadow: $h2-text-shadow;
@@ -35,6 +36,7 @@ h2 {
 
 p {
   word-spacing: 0rem;
+  line-height: 1.65;
 }
 
 a {
