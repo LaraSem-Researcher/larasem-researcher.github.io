@@ -21,6 +21,13 @@
   name_nl: Kwantitatief onderzoek
   weight: 3
 
+- name: Qualitative research
+  name_nl: Kwalitatief onderzoek
+  weight: 3
+
+- name: Interviews
+  weight: 2
+
 - name: Statistics
   name_nl: Statistiek
   weight: 2
