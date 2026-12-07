@@ -48,7 +48,7 @@
   section: experience
 
 - title: Organisation Development Analyst
-  title_nl: Analist Organisatieontwikkeling
+  title_nl: Organisatieontwikkelingsanalist
   date: 2024 – 2025
   subtitle: <p>NRG PALLAS</p><p>Alkmaar, The Netherlands</p><p>Worked on the optimization of the organisational change management process which was accepted by the ANVS.</p>
   subtitle_nl: <p>NRG PALLAS</p><p>Alkmaar, Nederland</p><p>Werkte aan de optimalisatie van het proces voor organisatorisch verandermanagement, dat is goedgekeurd door de ANVS.</p>
@@ -98,8 +98,8 @@
 - title: Data Analyst
   title_nl: Data-analist
   date: 2021 – 2022
-  subtitle: <p>Creative Dock</p><p>Prague, Czechia</p><p>Built and maintained data pipelines in Keboola, with data transformations in Python and storage in PostgreSQL. Conducted exploratory data analysis to generate insights for business stakeholders. Developed interactive dashboards in Qlik Sense. Supported internal research on employee satisfaction and well-being by designing surveys and automating their distribution with Python scripts.</p>
-  subtitle_nl: <p>Creative Dock</p><p>Praag, Tsjechië</p><p>Bouwde en onderhield datapijplijnen in Keboola, met datatransformaties in Python en opslag in PostgreSQL. Voerde verkennende data-analyses uit om inzichten te leveren aan zakelijke belanghebbenden. Ontwikkelde interactieve dashboards in Qlik Sense. Ondersteunde intern onderzoek naar medewerkerstevredenheid en welzijn door enquêtes te ontwerpen en de verspreiding ervan te automatiseren met Python-scripts.</p>
+  subtitle: <p>Creative Dock</p><p>Prague, Czechia</p><p>Built and maintained data pipelines in Keboola, with data transformations in Python and storage in PostgreSQL. Conducted exploratory data analysis to generate insights for business stakeholders. Developed interactive dashboards in QlikSense BI. Supported internal research on employee satisfaction and well-being by designing surveys and automating their distribution with Python scripts.</p>
+  subtitle_nl: <p>Creative Dock</p><p>Praag, Tsjechië</p><p>Bouwde en onderhield datapijplijnen in Keboola, met datatransformaties in Python en opslag in PostgreSQL. Voerde verkennende data-analyses uit om inzichten te leveren aan zakelijke belanghebbenden. Ontwikkelde interactieve dashboards in QlikSense BI. Ondersteunde intern onderzoek naar medewerkerstevredenheid en welzijn door enquêtes te ontwerpen en de verspreiding ervan te automatiseren met Python-scripts.</p>
   tags:
     - tag: PostgreSQL
     - tag: Python
